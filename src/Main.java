@@ -63,6 +63,7 @@ public class Main {
         testParsingGoodLine();
         testParsingBadFieldCount();
         testParsingInvalidNumber();
+        testParsingEmptyLine();
         System.out.println("============================");
     }
 
@@ -76,6 +77,9 @@ public class Main {
                 Motorcycle m = parseLine(line);
                 if (m != null) {
                     motorcycles.add(m);
+                    if (m instanceof StreetLegal) {
+                        streetLegal.add((StreetLegal) m);
+                    }
                 } else {
                     System.out.println("Skipping malformed line: " + line);
                 }
@@ -158,6 +162,17 @@ public class Main {
             System.out.println("PASS: Invalid number parsed caught safely.");
         } else {
             System.out.println("FAIL: Invalid number was accepted.");
+        }
+    }
+
+    public static void testParsingEmptyLine() {
+        String emptyLine = "";
+        Motorcycle m = parseLine(emptyLine);
+
+        if (m == null) {
+            System.out.println("PASS: Empty line rejected cleanly.");
+        } else {
+            System.out.println("FAIL: Empty line was accepted.");
         }
     }
 }
