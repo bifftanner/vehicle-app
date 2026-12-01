@@ -3,8 +3,8 @@ public class Dirtbike extends Motorcycle {
     private int suspensionTravel;
     private int tireSize;
 
-    public Dirtbike(String make, String model, int topSpeed, int engineDisplacement, int passengerCapacity, String engineType, int suspensionTravel, int tireSize) {
-        super(make, model, topSpeed, engineDisplacement, passengerCapacity);
+    public Dirtbike(String charClass, String make, String model, int topSpeed, int engineDisplacement, int passengerCapacity, String engineType, int suspensionTravel, int tireSize) {
+        super(charClass, make, model, topSpeed, engineDisplacement, passengerCapacity);
         this.engineType = engineType;
         this.suspensionTravel = suspensionTravel;
         this.tireSize = tireSize;

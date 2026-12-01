@@ -3,8 +3,8 @@ public class Cruiser extends Motorcycle implements StreetLegal {
     private boolean hasPassengerBackrest;
     private String licensePlate;
 
-    public Cruiser(String make, String model, int topSpeed, int engineDisplacement, int passengerCapacity, int saddlebagCapacity, boolean hasPassengerBackrest, String licensePlate) {
-        super(make, model, topSpeed, engineDisplacement, passengerCapacity);
+    public Cruiser(String charClass, String make, String model, int topSpeed, int engineDisplacement, int passengerCapacity, int saddlebagCapacity, boolean hasPassengerBackrest, String licensePlate) {
+        super(charClass, make, model, topSpeed, engineDisplacement, passengerCapacity);
         this.saddlebagCapacity = saddlebagCapacity;
         this.hasPassengerBackrest = hasPassengerBackrest;
         this.licensePlate = licensePlate;

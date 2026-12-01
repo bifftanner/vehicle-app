@@ -1,4 +1,5 @@
 public abstract class Motorcycle {
+    private String charClass;
     private String make;
     private String model;
     private int topSpeed;
@@ -9,7 +10,8 @@ public abstract class Motorcycle {
 
     public abstract String toCSV();
 
-    public Motorcycle(String make, String model, int topSpeed, int engineDisplacement, int passengerCapacity) {
+    public Motorcycle(String charClass, String make, String model, int topSpeed, int engineDisplacement, int passengerCapacity) {
+        this.charClass = charClass;
         this.make = make;
         this.model = model;
         this.topSpeed = topSpeed;

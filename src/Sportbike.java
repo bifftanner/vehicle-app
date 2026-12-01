@@ -3,8 +3,8 @@ public class Sportbike extends Motorcycle implements StreetLegal {
     private int tractionControlLevel;
     private String licensePlate;
 
-    public Sportbike(String make, String model, int topSpeed, int engineDisplacement, int passengerCapacity, int maxLeanAngle, int tractionControlLevel, String licensePlate) {
-        super(make, model, topSpeed, engineDisplacement, passengerCapacity);
+    public Sportbike(String charClass, String make, String model, int topSpeed, int engineDisplacement, int passengerCapacity, int maxLeanAngle, int tractionControlLevel, String licensePlate) {
+        super(charClass, make, model, topSpeed, engineDisplacement, passengerCapacity);
         this.maxLeanAngle = maxLeanAngle;
         this.tractionControlLevel = tractionControlLevel;
         this.licensePlate = licensePlate;
