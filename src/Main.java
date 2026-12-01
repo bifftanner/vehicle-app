@@ -28,7 +28,7 @@ public class Main {
             System.out.println(m.Ride());
         }
 
-
+        System.out.println("----------------------");
         System.out.println("Printing RideStreetLegal Function");
         System.out.println("----------------------");
 
@@ -42,18 +42,13 @@ public class Main {
 
         SaveToJson("save.txt");
 
-        for (Motorcycle m : motorcycles) {
-            System.out.println(m.Ride());
-        }
-
         Gson gson = new Gson();
         System.out.println("----------------------");
-        System.out.println("Read SaveFile and created new objects");
-        System.out.println("(Will Print Duplicate Objects)");
-        ReadFromJson("save.txt");
-        System.out.println("----------------------");
-        System.out.println("=== RUNNING PARSER TESTS ===");
+        System.out.println("=== Read SaveFile and Print Objects Read ===");
         System.out.println("============================");
+
+        ReadFromJson("save.txt");
+
         for (Motorcycle m : motorcycles) {
             System.out.println(m.Ride());
         }
